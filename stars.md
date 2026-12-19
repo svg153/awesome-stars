@@ -495,7 +495,7 @@
 - [xavidop/kojo](https://github.com/xavidop/kojo) - Self-hosted software factory: agents that build features, fix bugs, review pull requests and audit security.
 - [github/actions-lockfile](https://github.com/github/actions-lockfile) - The authoritative definition of the GitHub Actions dependency lockfile format, plus a Go parser for auditing and verifying the action pins in use across a repo's workflows.
 - [vladutt/hobstack](https://github.com/vladutt/hobstack) - Delegate a project, not a prompt. Hobstack gives each project a team of Claude Code agents: a lead plans the work, specialists build it, reviewers check it, and you approve the decisions that are your
-- [openchoreo/openchoreo](https://github.com/openchoreo/openchoreo) - OpenChoreo is an internal developer platform for Kubernetes
+- [openriti-platform/openriti](https://github.com/openriti-platform/openriti) - OpenChoreo is an internal developer platform for Kubernetes
 - [getopenpost/openpost](https://github.com/getopenpost/openpost) - Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.
 - [Microck/wallapop-cli](https://github.com/Microck/wallapop-cli) - unofficial terminal CLI for searching items, watching changes, and messaging sellers
 - [github/freno](https://github.com/github/freno) - freno: cooperative, highly available throttler service
@@ -1246,6 +1246,7 @@
 
 ## JavaScript 
 
+- [github/noodles-plugin](https://github.com/github/noodles-plugin) - 
 - [jamesmontemagno/studio-mixer](https://github.com/jamesmontemagno/studio-mixer) - An interactive 3D planner for recording spaces, camera framing, and lighting.
 - [github/pr-artifacts-getting-started](https://github.com/github/pr-artifacts-getting-started) - Getting started with PR artifacts: a task-board demo, a Markdown assessment, and an interactive visual diff.
 - [atlassian-labs/copilot-marketplace](https://github.com/atlassian-labs/copilot-marketplace) - Atlassian Copilot Marketplace
@@ -3581,6 +3582,7 @@
 
 ## TypeScript 
 
+- [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) - PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
 - [jamesmontemagno/github-flashback](https://github.com/jamesmontemagno/github-flashback) - GitHub Flashback: your year on GitHub as a video and shareable cards. 100% in your browser.
 - [MohamedSahbi/copilot-value-hub](https://github.com/MohamedSahbi/copilot-value-hub) - 
 - [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield) - A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.
@@ -4295,7 +4297,7 @@
 - [gdg-x/hoverboard](https://github.com/gdg-x/hoverboard) - Conference website template
 - [editorconfig/editorconfig-vscode](https://github.com/editorconfig/editorconfig-vscode) - EditorConfig extension for Visual Studio Code
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Visual Studio Code
-- [tabler/tabler](https://github.com/tabler/tabler) - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.
+- [tabler/tabler](https://github.com/tabler/tabler) - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.
 - [realworld-apps/realworld](https://github.com/realworld-apps/realworld) - "The mother of all demo apps" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more
 - [laurent22/joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
 - [portainer/portainer](https://github.com/portainer/portainer) - Making Docker and Kubernetes management easy.
