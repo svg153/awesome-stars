@@ -1246,6 +1246,7 @@
 
 ## JavaScript 
 
+- [helmcode/community-skills](https://github.com/helmcode/community-skills) - Open source agent skills built at Helmcode
 - [github/noodles-plugin](https://github.com/github/noodles-plugin) - 
 - [jamesmontemagno/studio-mixer](https://github.com/jamesmontemagno/studio-mixer) - An interactive 3D planner for recording spaces, camera framing, and lighting.
 - [github/pr-artifacts-getting-started](https://github.com/github/pr-artifacts-getting-started) - Getting started with PR artifacts: a task-board demo, a Markdown assessment, and an interactive visual diff.
@@ -2129,7 +2130,7 @@
 - [ForrestKnight/open-source-cs](https://github.com/ForrestKnight/open-source-cs) - Video discussing this curriculum:
 - [rShetty/awesome-podcasts](https://github.com/rShetty/awesome-podcasts) - Collection of awesome podcasts
 - [kkemple/awesome-pair-programming](https://github.com/kkemple/awesome-pair-programming) - :sparkles: Awesome pair programming resources :sparkles:
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚💎
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
 - [mdx-js/awesome](https://github.com/mdx-js/awesome) - A curated list of awesome MDX resources
 - [bnb/awesome-developer-streams](https://github.com/bnb/awesome-developer-streams) - 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻 Awesome Developers, Streaming
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
@@ -3086,7 +3087,7 @@
 ## Rust 
 
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-- [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) - The meta factory. Build your own software factory as a directed cyclic graph the engine enforces. Runs locally on your subscription.
+- [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) - The meta factory. Build your own software factory as a fully customisable directed cyclic graph of agents and deterministic scripts the engine enforces. Like CI, but starts at the issue (and naturally
 - [midudev/midulive](https://github.com/midudev/midulive) - Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
@@ -3592,7 +3593,7 @@
 - [rbkavin/noodle_creative_collab](https://github.com/rbkavin/noodle_creative_collab) - Noodle turns real-world spaces into collaborative AR ideation boards. Capture photos, bring them into AR, and build node-based workflows powered by GenAI. Connect input/output nodes to iteratively ref
 - [openfabriq/openfabriq](https://github.com/openfabriq/openfabriq) - Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code or OpenCode on your machine or your team's
 - [shinyobjectz/raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [kasuken/vscode-repoboard](https://github.com/kasuken/vscode-repoboard) - Every git repo on your machine, on one board in VS Code. Auto-discovery, a Ctrl+Alt+P switcher, dirty/behind/ahead at a glance, fetch & pull all.
 - [patniko/github-copilot-office](https://github.com/patniko/github-copilot-office) - The power of GitHub Copilot in PowerPoint, Excel and Word Office products
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) - Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
