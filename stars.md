@@ -490,7 +490,8 @@
 
 ## Go 
 
-- [zzet/gortex](https://github.com/zzet/gortex) - High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expos
+- [gastownhall/gascity](https://github.com/gastownhall/gascity) - Orchestration-builder SDK for multi-agent coding workflows
+- [zzet/gortex](https://github.com/zzet/gortex) - Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blas
 - [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).
 - [xavidop/kojo](https://github.com/xavidop/kojo) - Self-hosted software factory: agents that build features, fix bugs, review pull requests and audit security.
 - [github/actions-lockfile](https://github.com/github/actions-lockfile) - The authoritative definition of the GitHub Actions dependency lockfile format, plus a Go parser for auditing and verifying the action pins in use across a repo's workflows.
@@ -869,7 +870,6 @@
 - [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better 'df' alternative
 - [tomnomnom/gron](https://github.com/tomnomnom/gron) - Make JSON greppable!
 - [cilium/cilium](https://github.com/cilium/cilium) - eBPF-based Networking, Security, and Observability
-- [mergestat/mergestat-lite](https://github.com/mergestat/mergestat-lite) - Query git repositories with SQL. Generate reports, perform status checks, analyze codebases. 🔍 📊
 - [infracost/infracost](https://github.com/infracost/infracost) - Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left!
 - [augmentable-dev/tickgit](https://github.com/augmentable-dev/tickgit) - Manage your repository's TODOs, tickets and checklists as config in your codebase.
 - [streamdal/plumber](https://github.com/streamdal/plumber) - A swiss army knife CLI tool for interacting with Kafka, RabbitMQ and other messaging systems.
@@ -1016,6 +1016,7 @@
 
 ## HTML 
 
+- [dimetron/agent-platform-course](https://github.com/dimetron/agent-platform-course) - Course materials: Enterprise Agent Platform on Kubernetes and Agent Substrate (FWDays Academy crash course)
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An
 - [guzzipa/padito](https://github.com/guzzipa/padito) - Convertí tu iPad viejo en un panel de control para tu Mac: macropad, calendario, Claude, música y más. Gratis y local.
 - [markrussinovich/DemoSimulator](https://github.com/markrussinovich/DemoSimulator) - Windows demo authoring and playback with portable multi-video projects, pause points, and presenter-controlled progression.
@@ -1246,6 +1247,7 @@
 
 ## JavaScript 
 
+- [davidop/academyverso-2026](https://github.com/davidop/academyverso-2026) - Demo de AcademyVerso 2026: el público crea planetas desde GitHub Mobile (Issue → Actions → Cloudflare D1) que aparecen en un universo Three.js, mientras Copilot, Claude y Codex desarrollan el código e
 - [helmcode/community-skills](https://github.com/helmcode/community-skills) - Open source agent skills built at Helmcode
 - [github/noodles-plugin](https://github.com/github/noodles-plugin) - 
 - [jamesmontemagno/studio-mixer](https://github.com/jamesmontemagno/studio-mixer) - An interactive 3D planner for recording spaces, camera framing, and lighting.
@@ -1421,7 +1423,6 @@
 - [marp-team/marpit](https://github.com/marp-team/marpit) - The skinny framework for creating slide deck from Markdown
 - [github/hotkey](https://github.com/github/hotkey) - Trigger an action on an element with a keyboard shortcut.
 - [github/lock](https://github.com/github/lock) - Lock Action to support deployment locking for the branch-deploy Action
-- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [github/github-app-js-sample](https://github.com/github/github-app-js-sample) - Sample of a GitHub App that comments new pull requests
 - [danilat/mcp-dndzgz](https://github.com/danilat/mcp-dndzgz) - A MCP Server to know about Zaragoza bus, tram and bizi services in realtime
 - [skills/getting-started-with-github-copilot](https://github.com/skills/getting-started-with-github-copilot) - Learn, build, debug, and ship faster than ever with your favorite AI pair programmer.
@@ -2305,6 +2306,7 @@
 
 ## Python 
 
+- [overment/homelab](https://github.com/overment/homelab) - nix-darwin Mac worker setup for Limen, plus standalone media, OCR, local AI, and desktop tools. Personal snapshot with one fictitious Mac.
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [ruvelro/opencesta](https://github.com/ruvelro/opencesta) - Dataset público y con histórico de precios de supermercados españoles. Adaptadores mantenibles sobre APIs JSON, zonificación real y contract tests diarios.
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) - GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
@@ -2666,13 +2668,14 @@
 - [github-community-projects/evergreen](https://github.com/github-community-projects/evergreen) - GitHub Action to enable automated security updates and open a issue/PR in repos in an org that have dependency files but no dependabot.yaml file
 - [mohammadmahdi-termux/hackCCTV](https://github.com/mohammadmahdi-termux/hackCCTV) - Hackcctv
 - [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) - Published in CNCF Landscape: A MCP server for Kubernetes.
+- [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [astral-sh/ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust.
 - [browser-use/workflow-use](https://github.com/browser-use/workflow-use) - ⚙️ Create and run workflows (RPA 2.0)
 - [mem0ai/mem0](https://github.com/mem0ai/mem0) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
 - [camel-ai/owl](https://github.com/camel-ai/owl) - 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation
 - [open-webui/mcpo](https://github.com/open-webui/mcpo) - A simple, secure MCP-to-OpenAPI proxy server
 - [techgaun/github-dorks](https://github.com/techgaun/github-dorks) - Find leaked secrets via github search
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [pablotoledo/AlGranoBot](https://github.com/pablotoledo/AlGranoBot) - 
 - [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [oumi-ai/oumi](https://github.com/oumi-ai/oumi) - Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!
@@ -2703,7 +2706,7 @@
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
 - [3b1b/videos](https://github.com/3b1b/videos) - Code for the manim-generated scenes used in 3blue1brown videos
 - [3b1b/manim](https://github.com/3b1b/manim) - Animation engine for explanatory math videos
-- [hongbo-miao/hongbomiao.com](https://github.com/hongbo-miao/hongbomiao.com) - A personal research and development (R&D) lab that facilitates the sharing of knowledge.
+- [hongbo-miao/lab](https://github.com/hongbo-miao/lab) - A personal research and development (R&D) lab for exploring ideas and sharing what I learn.
 - [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) - Agent Laboratory is an end-to-end autonomous research workflow meant to assist you as the human researcher toward implementing your research ideas
 - [danielgatis/rembg](https://github.com/danielgatis/rembg) - Rembg is a tool to remove images background
 - [CatchTheTornado/text-extract-api](https://github.com/CatchTheTornado/text-extract-api) - Document (PDF, Word, PPTX ...) extraction and parse API using state of the art modern OCRs + Ollama supported models. Anonymize documents. Remove PII. Convert any document or picture to structured JSO
@@ -2877,7 +2880,7 @@
 - [wireviz/WireViz](https://github.com/wireviz/WireViz) - Easily document cables and wiring harnesses.
 - [robotframework/robotframework](https://github.com/robotframework/robotframework) - Generic automation framework for acceptance testing and RPA
 - [behave/behave](https://github.com/behave/behave) - BDD, Python style.
-- [textX/textX](https://github.com/textX/textX) - Domain-Specific Languages and parsers in Python made easy http://textx.github.io/textX/
+- [textX/textX](https://github.com/textX/textX) - Domain-Specific Languages and parsers in Python made easy https://textx.org/
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) - All Algorithms implemented in Python
 - [mingrammer/diagrams](https://github.com/mingrammer/diagrams) - :art: Diagram as Code for prototyping cloud system architectures
 - [milo-minderbinder/AWS-PlantUML](https://github.com/milo-minderbinder/AWS-PlantUML) - PlantUML sprites, macros, and other includes for AWS components.
@@ -3086,7 +3089,8 @@
 
 ## Rust 
 
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [anthropics/rattle](https://github.com/anthropics/rattle) - 
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 - [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot) - The meta factory. Build your own software factory as a fully customisable directed cyclic graph of agents and deterministic scripts the engine enforces. Like CI, but starts at the issue (and naturally
 - [midudev/midulive](https://github.com/midudev/midulive) - Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
@@ -3147,7 +3151,6 @@
 - [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 - [mikeroyal/WSL-Guide](https://github.com/mikeroyal/WSL-Guide) - Windows Subsystem for Linux (WSL) Guide. Use WSL develop to with Kubernetes and in the Cloud (Microsoft Azure, AWS, and Google Cloud).
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents
-- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Build and run personal apps in TypeScript on your own computer.
 - [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) - Get 10X more out of Claude Code, Codex or any coding agent
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap) - Open source Loom alternative. Beautiful, shareable screen recordings.
 - [perstarkse/minne](https://github.com/perstarkse/minne) - Minne, a read-it-later & personal knowledge management solution
@@ -3237,6 +3240,7 @@
 - [sharkdp/bugreport](https://github.com/sharkdp/bugreport) - Rust library to collect system and environment information for bug reports
 - [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket) - An operating system designed for hosting containers
 - [sheshbabu/rustmart-yew-example](https://github.com/sheshbabu/rustmart-yew-example) - Single Page Application (SPA) written using Rust, Wasm and Yew
+- [patrickdevivo/askgit](https://github.com/patrickdevivo/askgit) - Query local Git history with SQL
 - [RediSearch/RediSearch](https://github.com/RediSearch/RediSearch) - A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations.
 - [Rigellute/spotify-tui](https://github.com/Rigellute/spotify-tui) - Spotify for the terminal written in Rust 🚀
 - [jonhoo/griddle](https://github.com/jonhoo/griddle) - A HashMap variant that spreads resize load across inserts
@@ -3583,6 +3587,7 @@
 
 ## TypeScript 
 
+- [overment/limen](https://github.com/overment/limen) - Turn GitHub issues into reviewed PRs on your own machines with sandboxed Pi agents. Personal setup shared as a snapshot for inspiration.
 - [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) - PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.
 - [jamesmontemagno/github-flashback](https://github.com/jamesmontemagno/github-flashback) - GitHub Flashback: your year on GitHub as a video and shareable cards. 100% in your browser.
 - [MohamedSahbi/copilot-value-hub](https://github.com/MohamedSahbi/copilot-value-hub) - 
@@ -3792,6 +3797,7 @@
 - [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) - Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
 - [BlackHatDevX/openspot-music-app](https://github.com/BlackHatDevX/openspot-music-app) - OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android
 - [TheGreenCedar/codex-autoresearch](https://github.com/TheGreenCedar/codex-autoresearch) - A codex plugin for running optimization loops inside a codebase. It is useful when you have a measurable target and many possible changes to try: test runtime, build speed, bundle size, model loss, Li
+- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.
 - [xt42io/avnac](https://github.com/xt42io/avnac) - Free browser-based design software.
 - [nicoduclare/moggmon](https://github.com/nicoduclare/moggmon) - pokemon but cc0
 - [dennisklappe/CloudMeet](https://github.com/dennisklappe/CloudMeet) - Open-source Calendly alternative running on Cloudflare's free tier. Meeting scheduler with Google Calendar and Outlook sync.
@@ -3916,7 +3922,8 @@
 - [debs-obrien/ai-learning-hub](https://github.com/debs-obrien/ai-learning-hub) - 🧠 A personal learning management app for organizing AI-related resources
 - [snarktank/ralph](https://github.com/snarktank/ralph) - Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.
 - [subsy/ralph-tui](https://github.com/subsy/ralph-tui) - 
-- [eigent-ai/eigent](https://github.com/eigent-ai/eigent) - Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork
+- [eigent-ai/eigent](https://github.com/eigent-ai/eigent) - Eigent: The Open Source and Free Alternative to Claude Cowork
+- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Build and run personal apps in TypeScript on your own computer.
 - [aymenfurter/ralph](https://github.com/aymenfurter/ralph) - Ralph for GitHub Copilot
 - [tamnguyenvan/screenarc](https://github.com/tamnguyenvan/screenarc) - ScreenArc – Cross-platform screen recorder & editor with automatic cinematic zooms, mouse tracking, and effortless video creation.
 - [adrianhajdin/signalist_stock-tracker-app](https://github.com/adrianhajdin/signalist_stock-tracker-app) - Stock Market app built with Next.js, Shadcn, Better Auth, and Inngest. Track prices, set alerts, explore insights, manage watchlists, and automate workflows for notifications and analytics.
@@ -4328,7 +4335,6 @@
 
 - [Naroh091/hermes-war-room](https://github.com/Naroh091/hermes-war-room) - UI layer for the native Hermes orchestration features
 - [antonreshetov/timefall](https://github.com/antonreshetov/timefall) - Tracks and Records Your Work Time Accurately
-- [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) - 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.
 - [inovector/mixpost](https://github.com/inovector/mixpost) - Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.
 - [AutomaApp/automa](https://github.com/AutomaApp/automa) - A browser extension for automating your browser by connecting blocks
 - [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) - Collection of handy online tools for developers, with great UX.
