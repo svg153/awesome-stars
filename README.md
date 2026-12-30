@@ -4655,3 +4655,11 @@
 
 To the extent possible under law, [svg153](https://github.com/svg153) has waived all copyright and related or neighboring rights to this work.
 
+[![CI](https://github.com/svg153/awesome-stars/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/awesome-stars/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  G[GitHub stars] --> V[validate-links] --> A[awesome list output]
+```
