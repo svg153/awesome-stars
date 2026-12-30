@@ -1,0 +1,10 @@
+# Normalize text to LF in the repo; keep binaries untouched.
+* text=auto eol=lf
+
+*.png binary
+*.gif binary
+*.jpg binary
+*.mp4 binary
+*.ico binary
+
+package-lock.json -text
