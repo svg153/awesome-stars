@@ -42,8 +42,8 @@ function validate() {
   const readmeContent = readFileSync(README_PATH, 'utf-8');
   const starsContent = readFileSync(STARS_PATH, 'utf-8');
 
-  const readmeLinks = extractLinks(readmeContent);
-  const starsLinks = extractLinks(starsContent);
+  const readmeLinks = extractLinks(readmeContent).map((l) => ({ ...l, file: 'README.md' }));
+  const starsLinks = extractLinks(starsContent).map((l) => ({ ...l, file: 'stars.md' }));
   const allLinks = [...readmeLinks, ...starsLinks];
 
   const anchorSet = extractAnchors(readmeContent);
@@ -51,9 +51,14 @@ function validate() {
   const httpLinks = [];
   const brokenAnchors = [];
   const duplicateLinks = [];
-  const seen = new Set();
+  // README mirrors stars.md by design (same repo list, two presentations), so a
+  // URL appearing in both files is expected. Duplicates are only meaningful
+  // WITHIN one file.
+  const seenReadme = new Set();
+  const seenStars = new Set();
 
-  for (const { text, url } of allLinks) {
+  for (const { text, url, file } of allLinks) {
+    const seen = file === 'stars.md' ? seenStars : seenReadme;
     if (seen.has(url)) {
       duplicateLinks.push({ text, url });
       continue;
@@ -86,7 +91,7 @@ function validate() {
 
   console.log(`📊 Summary:`);
   console.log(`   Total links: ${allLinks.length}`);
-  console.log(`   Unique links: ${seen.size}`);
+  console.log(`   Unique links: ${new Set([...seenReadme, ...seenStars]).size}`);
   console.log(`   Local anchors: ${anchorSet.size}`);
   console.log(`   HTTP/HTTPS links: ${httpLinks.length}`);
   console.log(`   Broken anchors: ${brokenAnchors.length}`);
@@ -107,7 +112,13 @@ function validate() {
   }
 
   // Report duplicates (exclude Back to Index)
-  const realDupes = duplicateLinks.filter(d => !d.text.includes('Back to Index'));
+  // The generator's own credit links appear twice on purpose: once in the
+  // header (attribution) and once in the curated list.
+  const DUPLICATE_ALLOWLIST = new Set([
+    'https://github.com/abhijithvijayan/stargazed',
+    'https://github.com/maguowei/starred',
+  ]);
+  const realDupes = duplicateLinks.filter(d => !d.text.includes('Back to Index') && !DUPLICATE_ALLOWLIST.has(d.url));
   if (realDupes.length > 0) {
     console.log(`📋 ${realDupes.length} duplicate repo links:`);
     for (const { text, url } of realDupes.slice(0, 10)) {
