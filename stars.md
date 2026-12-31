@@ -13,8 +13,8 @@
 - [Batchfile](#batchfile)
 - [Bru](#bru)
 - [C](#c)
-- [C#](#c#)
-- [C++](#c++)
+- [C#](#c-1)
+- [C++](#c-2)
 - [CMake](#cmake)
 - [CSS](#css)
 - [CUE](#cue)
@@ -182,7 +182,7 @@
 - [land-boards/lb-Arduino-Code](https://github.com/land-boards/lb-Arduino-Code) - land-boards - Arduino Code
 - [robertdavidgraham/telnetlogger](https://github.com/robertdavidgraham/telnetlogger) - Simulates enough of a Telnet connection in order to log failed login attempts.
 
-## C# # 
+## C#
 
 - [psantosl/p2pcopy](https://github.com/psantosl/p2pcopy) - Small command line application to do p2p copy not using a central server... based on UDT
 - [jamesmontemagno/tiny-clips](https://github.com/jamesmontemagno/tiny-clips) - A lightweight macOS & Windows menu bar app for capturing screenshots (PNG), video (MP4), and animated GIFs of a selected screen region.
@@ -222,7 +222,7 @@
 - [NewEraCracker/LOIC](https://github.com/NewEraCracker/LOIC) - Deprecated - Low Orbit Ion Cannon - An open source network stress tool, written in C#. Based on Praetox's LOIC project. USE ON YOUR OWN RISK. WITHOUT ANY EXPRESS OR IMPLIED WARRANTIES. IF YOU GET V& I
 - [ClusterM/hakchi2](https://github.com/ClusterM/hakchi2) - Tool that allows you to add more games to your NES/SNES Classic Mini. WARNING: hakchi2 is no longer supported. Please use hakchi2 CE.
 
-## C++ 
+## C++
 
 - [ARMSX2/ARMSX2](https://github.com/ARMSX2/ARMSX2) - ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms
 - [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) - Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.

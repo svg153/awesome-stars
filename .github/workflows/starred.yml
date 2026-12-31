@@ -44,6 +44,24 @@ jobs:
           --token "${TOKEN}" \
           --message "${MESSAGE}" \
           --filename stars.md
+    - name: fix punctuation anchors (starred emits #c# / #c++)
+      run: |
+        python - << 'EOF'
+        import io
+        p = 'stars.md'
+        s = io.open(p, encoding='utf-8').read()
+        s = s.replace('- [C#](#c#)', '- [C#](#c-1)')
+        s = s.replace('- [C++](#c++)', '- [C++](#c-2)')
+        s = s.replace('## C# # 
+', '## C#
+')
+        s = s.replace('## C++ 
+', '## C++
+')
+        io.open(p, 'w', encoding='utf-8', newline='
+').write(s)
+        print('anchors normalized')
+        EOF
     - name: update repo category by topic
       env:
         TOKEN: ${{ secrets.GITHUB_TOKEN }}
