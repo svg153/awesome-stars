@@ -50,6 +50,7 @@ jobs:
         import io
         p = 'stars.md'
         s = io.open(p, encoding='utf-8').read()
+        s = s.replace('http://mirrors.creativecommons.org', 'https://mirrors.creativecommons.org')
         s = s.replace('- [C#](#c#)', '- [C#](#c-1)')
         s = s.replace('- [C++](#c++)', '- [C++](#c-2)')
         s = s.replace('## C# # 
